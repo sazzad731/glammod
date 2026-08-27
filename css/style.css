@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+
+
+
+.nav-hero-div{
+    border-radius: 32px;
+    background-color: var(--color-bg-soft);
+    padding: 35px clamp(16px, calc(10.346px + 1.504vw), 32px);
+    background-image: url("../assets/images/hero-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+/* header section */
+
+.header{
+    padding: 32px clamp(16px, calc(-5.91px + 5.827vw), 78px);
+}
+
+.nav-ul.active{
+    top: 0px;
+}
+
+.menu-bar{
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.close {
+    position: absolute;
+    z-index: 20;
+    color: var(--color-white);
+    right: 20px;
+    top: 20px;
+    font-size: 28px;
+    padding: 0px 10px;
+    background-color: transparent;
+    display: none;
+}
+.close.active{
+    display: block;
+}
+
+.menu-line{
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-white);
+}
+
+.nav-p-mobile{
+    display: none;
+}
+
+
+
+
+
+
+
+
+/* hero section */
+.hero-section{
+    gap: 25px;
+}
+
+.hero-left-div{
+    padding-top: clamp(0px, calc(-14.489px + 3.853vw), 41px);
+    max-width: 634px;
+}
+
+.buy-now-btn{
+    padding: clamp(20px, calc(17.173px + 0.752vw), 28px) clamp(40px, calc(28.692px + 3.008vw), 72px);
+}
+.buy-now-arrow{
+    background-color: var(--color-white);
+    padding: 20px;
+    border-radius: 200px;
+    width: clamp(64px, calc(58.346px + 1.504vw), 80px);
+    height: clamp(64px, calc(58.346px + 1.504vw), 80px);
+}
+
+.hero-stat{
+    padding: 0px 16px;
+}
+
+
+
+
+
+/* fashion award section */
+.fashion-award-section{
+    padding: 40px 0px;
+}
+
+.marquee-div{
+    gap: 133.67px;
+}
+
+.fashion-award-dot{
+    width: 22px;
+    height: 22px;
+    background-color: #D9D9D9;
+    border-radius: 50%;
+    position: relative;
+}
+.fashion-award-dot::after{
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: #D9D9D9;
+    bottom: -14px;
+    border-radius: 50%;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+
+
+
+
+
+/* WorldFashion section */
+.world-fashion-section{
+    padding-top: 61px;
+    padding-bottom: 72px;
+    background-color: var(--color-accent-2);
+    background-image: url("../assets/images/WorldFashion-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.social-icon-div{
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid var(--color-main-text);
+    border-radius: 80px;
+    padding: 8px;
+}
+
+.world-fashion-h2{
+    max-width: 734px;
+}
+
+.world-fashion-p{
+    max-width: 491px;
+}
+
+.WorldFashion-avatar-div{
+    display: flex;
+    justify-content: center;
+    width: 144px;
+    height: 144px;
+    border-radius: 200px;
+    object-fit: cover;
+    border: 5px solid var(--color-white);
+    overflow: hidden;
+}
+
+.WorldFashion-avatar-img-1{
+    transform: scale(1.5);
+}
+.WorldFashion-avatar-img-2{
+    transform: scale(1.2);
+}
+.WorldFashion-avatar-img-3{
+    width: 143px;
+    height: 215px;
+    margin-top: -19px;
+}
+
+.WorldFashion-img-div{
+    height: 312px;
+    border-radius: 200px;
+    border: 5px solid var(--color-white);
+    overflow: hidden;
+    object-fit: cover;
+}

@@ -1,0 +1,30 @@
+@media screen and (max-width: 1024px) {
+    /* header section */
+    .nav-ul{
+        flex-direction: column;
+        position: absolute;
+        background-color: var(--color-black);
+        right: 0px;
+        top: -500px;
+        width: 100%;
+        padding: 60px 0px;
+        border-radius: 40px;
+        transition: all .3s;
+    }
+    .menu-bar{
+        display: flex;
+    }
+    .nav-p-desk{
+        display: none;
+    }
+    .nav-p-mobile {
+        display: block;
+    }
+
+
+    
+    /* hero section */
+    .hero-section{
+        flex-direction: column-reverse;
+    }
+}

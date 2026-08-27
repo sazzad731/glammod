@@ -1,0 +1,294 @@
+.container{
+    max-width: 1440px;
+    padding: 24px clamp(16px, calc(14.586px + 0.376vw), 20px);
+    margin: 0 auto;
+}
+.content-container{
+    max-width: 1244px;
+    margin: 0 auto;
+}
+
+.glam-font-space{
+    font-family: "Space Grotesk", sans-serif;
+}
+.glam-font-noto{
+    font-family: "Noto Sans", sans-serif;
+}
+
+
+
+
+/* background color */
+.glam-bg-black{
+    background-color: var(--color-black);
+}
+.glam-bg-heading{
+    background-color: var(--color-heading);
+}
+
+
+
+
+
+/* text color */
+.glam-color-white{
+    color: var(--color-white);
+}
+.glam-color-heading{
+    color: var(--color-heading);
+}
+.glam-color-main-text{
+    color: var(--color-main-text);
+}
+.glam-color-dark{
+    color: var(--color-dark);
+}
+
+
+
+
+
+
+/* font weight */
+.glam-font-900{
+    font-weight: 900;
+}
+.glam-font-800{
+    font-weight: 800;
+}
+.glam-font-700{
+    font-weight: 700;
+}
+.glam-font-600{
+    font-weight: 600;
+}
+.glam-font-500{
+    font-weight: 500;
+}
+.glam-font-400{
+    font-weight: 400;
+}
+
+
+
+
+
+
+/* font size */
+.glam-font-84px{
+    font-size: clamp(38px, calc(21.744px + 4.323vw), 84px);
+}
+.glam-font-60px{
+    font-size: 60px;
+}
+.glam-font-50px{
+    font-size: 50px;
+}
+.glam-font-21px{
+    font-size: 21px;
+}
+.glam-font-73px{
+    font-size: 73px;
+}
+.glam-font-28px{
+    font-size: 28px;
+}
+.glam-font-16px{
+    font-size: 16px;
+}
+.glam-font-12px{
+    font-size: 12px;
+}
+
+
+
+
+
+/* gap */
+.glam-gap-24px{
+    gap: 24px;
+}
+.glam-gap-20px{
+    gap: 20px;
+}
+.glam-gap-19px{
+    gap: 19.75px;
+}
+.glam-gap-16px{
+    gap: 16px;
+}
+
+
+
+
+
+
+
+/* line height */
+.glam-line-25px{
+    line-height: 25px;
+}
+.glam-line-24px{
+    line-height: 24px;
+}
+.glam-line-104px{
+    line-height: clamp(50px, calc(30.917px + 5.075vw), 104px);
+}
+.glam-line-71px{
+    line-height: 71px;
+}
+.glam-line-48px{
+    line-height: 48px;
+}
+.glam-line-93px{
+    line-height: 93px;
+}
+.glam-line-36px{
+    line-height: 36px;
+}
+.glam-line-32px{
+    line-height: 32px;
+}
+.glam-line-16px{
+    line-height: 16px;
+}
+.glam-line-93px{
+    line-height: 93px;
+}
+
+
+
+
+
+/* letter spacing */
+.glam-letter-1{
+    letter-spacing: 1%;
+}
+.glam-letter-2{
+    letter-spacing: 2%;
+}
+.glam-letter-3{
+    letter-spacing: 3%;
+}
+
+
+
+
+
+
+/* border radius */
+.glam-radius-200px{
+    border-radius: 200px;
+}
+.glam-radius-64px{
+    border-radius: 64px;
+}
+.glam-radius-32px{
+    border-radius: 32px;
+}
+.glam-radius-80px{
+    border-radius: 80px;
+}
+.glam-radius-24px{
+    border-radius: 24px;
+}
+.glam-radius-16px{
+    border-radius: 16px;
+}
+
+
+
+
+
+
+/* margin */
+.glam-mb-44px{
+    margin-bottom: 44px;
+}
+.glam-mb-24px{
+    margin-bottom: 24px;
+}
+.glam-mb-56px{
+    margin-bottom: 56px;
+}
+.glam-mb-80px{
+    margin-bottom: 80px;
+}
+.glam-mb-32px{
+    margin-bottom: 32px;
+}
+.glam-mb-68px{
+    margin-bottom: 68px;
+}
+.glam-mb-20px{
+    margin-bottom: 20px;
+}
+.glam-mb-8px{
+    margin-bottom: 8px;
+}
+
+
+
+
+
+
+
+
+/* flex box */
+.glam-flex-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.glam-flex{
+    display: flex;
+}
+.glam-align-center{
+    align-items: center;
+}
+.glam-justify-between{
+    justify-content: space-between;
+}
+
+
+
+
+
+.glam-uppercase{
+    text-transform: uppercase;
+}
+
+
+
+.glam-position-relative{
+    position: relative;
+}
+.glam-position-absolute{
+    position: absolute;
+}
+
+.glam-text-center{
+    text-align: center;
+}
+.glam-text-end{
+    text-align: end;
+}
+
+.glam-pointer{
+    cursor: pointer;
+}
+
+.glam-width-100{
+    width: 100%;
+}
+
+
+
+.heading-h2{
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 73px;
+    line-height: 93px;
+    letter-spacing: 2%;
+    text-transform: uppercase;
+}

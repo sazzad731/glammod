@@ -1,0 +1,47 @@
+*, *::after, *::before{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Noto Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul li {
+    list-style: none;
+}
+
+img{
+    display: block;
+}
+
+button{
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+:root{
+    --color-white: #FFFFFF;
+    --color-main-text: #525252;
+    --color-heading: #0C1C30;
+    --color-accent-star: #FFB525;
+    --color-gray-line: #8F8F8F;
+    --color-accent-3: #BBF6BE;
+    --color-dark: #212121;
+    --color-accent-1: #D6E9FF;
+    --color-black: #000000;
+    --color-bg-gray: #FAFAFA;
+    --color-accent-2: #D9D0FF;
+    --color-bg-soft: #EBEEED;
+    --color-gray: #EFEFEF;
+}
