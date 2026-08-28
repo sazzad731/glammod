@@ -85,9 +85,8 @@
 }
 
 .hero-stat{
-    padding: 0px 16px;
+    padding: 0px clamp(0px, calc(-5.659px + 1.505vw), 16px);
 }
-
 
 
 
@@ -95,29 +94,27 @@
 /* fashion award section */
 .fashion-award-section{
     padding: 40px 0px;
+    overflow: hidden;
 }
 
 .marquee-div{
-    gap: 133.67px;
+    gap: 289.34px;
+    width: 2024px;
 }
 
-.fashion-award-dot{
+.marquee-div-p{
+    position: relative;
+}
+.marquee-div-p::after{
+    content: "";
+    position: absolute;
     width: 22px;
     height: 22px;
     background-color: #D9D9D9;
+    top: 50%;
     border-radius: 50%;
-    position: relative;
-}
-.fashion-award-dot::after{
-    content: "";
-    position: absolute;
-    width: 10px;
-    height: 10px;
-    background-color: #D9D9D9;
-    bottom: -14px;
-    border-radius: 50%;
-    left: 50%;
-    transform: translate(-50%);
+    right: -166.67px;
+    transform: translate(-50%, -50%);
 }
 
 

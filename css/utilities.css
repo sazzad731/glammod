@@ -79,7 +79,7 @@
     font-size: clamp(38px, calc(21.744px + 4.323vw), 84px);
 }
 .glam-font-60px{
-    font-size: 60px;
+    font-size: clamp(30px, calc(19.389px + 2.822vw), 60px);
 }
 .glam-font-50px{
     font-size: 50px;
@@ -209,10 +209,10 @@
     margin-bottom: 24px;
 }
 .glam-mb-56px{
-    margin-bottom: 56px;
+    margin-bottom: clamp(35px, calc(27.572px + 1.976vw), 56px);
 }
 .glam-mb-80px{
-    margin-bottom: 80px;
+    margin-bottom: clamp(30px, calc(12.314px + 4.704vw), 80px);
 }
 .glam-mb-32px{
     margin-bottom: 32px;
@@ -280,6 +280,10 @@
 
 .glam-width-100{
     width: 100%;
+}
+
+.glam-text-nowrap{
+    text-wrap: nowrap;
 }
 
 

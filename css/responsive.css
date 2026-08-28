@@ -27,4 +27,21 @@
     .hero-section{
         flex-direction: column-reverse;
     }
+
+    .years-of-p,
+    .happy-customers-p,
+    .product-brand-p{
+        font-size: clamp(10px, calc(6.513px + 0.927vw), 16px);
+    }
+
+    .hero-stat-p-1{
+        line-height: clamp(30px, calc(6.173px + 6.337vw), 71px)
+    }
+}
+
+
+@media screen and (max-width: 425px){
+    .hero-stat-flex{
+        justify-content: space-between;
+    }
 }
