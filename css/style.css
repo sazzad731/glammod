@@ -66,6 +66,7 @@
 /* hero section */
 .hero-section{
     gap: 25px;
+    align-items: start;
 }
 
 .hero-left-div{
@@ -99,8 +100,23 @@
     align-items: center;
     flex-direction: column;
     border-radius: 80px 0px 0px 0px;
+    -webkit-mask: radial-gradient(circle 175px at calc(100% + 0px) 102%, transparent 99%, black 100%);
+    mask: radial-gradient(circle 175px at calc(100% + 0px) 102%, transparent 99%, black 100%);
 }
 
+.hero-char{
+    border-radius: 0px 80px 0px 0px;
+    -webkit-mask: radial-gradient(circle 175px at calc(5% - 17px) 102%, transparent 99%, black 100%);
+    mask: radial-gradient(circle 175px at calc(5% - 17px) 102%, transparent 99%, black 100%);
+}
+
+.hero-stone-div{
+    padding: 16px;
+    border: 1px solid var(--color-main-text);
+    border-radius: 50%;
+    max-width: fit-content;
+    margin-top: -150px;
+}
 
 
 
