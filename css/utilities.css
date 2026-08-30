@@ -108,6 +108,9 @@
 
 
 /* gap */
+.glam-gap-44px{
+    gap: clamp(24px, calc(16.926px + 1.881vw), 44px);
+}
 .glam-gap-24px{
     gap: 24px;
 }
@@ -209,6 +212,12 @@
 /* margin */
 .glam-mb-176px{
     margin-bottom: 176px;
+}
+.glam-mb-53px{
+    margin-bottom: 53px;
+}
+.glam-mb-46px{
+    margin-bottom: 46px;
 }
 .glam-mb-44px{
     margin-bottom: 44px;

@@ -66,7 +66,6 @@
 /* hero section */
 .hero-section{
     gap: 25px;
-    align-items: start;
 }
 
 .hero-left-div{
@@ -93,29 +92,92 @@
 
 .fashion-awward-div{
     background: linear-gradient(to bottom, #5DEECB, #32D3AC);
-    width: 279px;
-    height: 438px;
-    padding: 67px 41px 0px 42px;
+    width: calc(50% - 8px);
+    height: auto;
+    padding: clamp(30px, calc(-41.711px + 19.072vw), 67px) clamp(0px, calc(-79.464px + 21.134vw), 41px) 0px clamp(0px, calc(-81.402px + 21.649vw), 42px);
     display: flex;
     align-items: center;
     flex-direction: column;
     border-radius: 80px 0px 0px 0px;
-    -webkit-mask: radial-gradient(circle 175px at calc(100% + 0px) 102%, transparent 99%, black 100%);
-    mask: radial-gradient(circle 175px at calc(100% + 0px) 102%, transparent 99%, black 100%);
+
+    -webkit-mask: radial-gradient(circle clamp(90px, calc(-78.619px + 44.845vw), 177px) at calc(100% + 2px) calc(100% + clamp(1px, calc(-16.443px + 4.639vw), 10px)), transparent 99%, black 100%);
+
+    mask: radial-gradient(circle clamp(90px, calc(-78.619px + 44.845vw), 177px) at calc(100% + 2px) calc(100% + clamp(1px, calc(-16.443px + 4.639vw), 10px)), transparent 99%, black 100%);
 }
 
 .hero-char{
     border-radius: 0px 80px 0px 0px;
-    -webkit-mask: radial-gradient(circle 175px at calc(5% - 17px) 102%, transparent 99%, black 100%);
-    mask: radial-gradient(circle 175px at calc(5% - 17px) 102%, transparent 99%, black 100%);
+    -webkit-mask: radial-gradient(circle clamp(90px, calc(-78.619px + 44.845vw), 177px) at calc(0% - clamp(2px, calc(0.779px + 0.325vw), 4px)) calc(100% + clamp(1px, calc(-16.443px + 4.639vw), 10px)), transparent 99%, black 100%);
+
+    mask: radial-gradient(circle clamp(90px, calc(-78.619px + 44.845vw), 177px) at calc(0% - clamp(2px, calc(0.779px + 0.325vw), 4px)) calc(100% + clamp(1px, calc(-16.443px + 4.639vw), 10px)), transparent 99%, black 100%);
+    width: calc(50% - 8px);
+    object-fit: cover;
 }
 
 .hero-stone-div{
+    width: clamp(160px, calc(-175.299px + 89.175vw), 333px);
+    height: clamp(160px, calc(-175.299px + 89.175vw), 333px);
     padding: 16px;
     border: 1px solid var(--color-main-text);
     border-radius: 50%;
     max-width: fit-content;
-    margin-top: -150px;
+    margin-top: clamp(-150px, calc(79.175px + -40.206vw), -72px);
+    position: relative;
+}
+
+.hero-stone-div::before{
+    content: "";
+    position: absolute;
+    left: clamp(-51px, calc(-3.99px + -8.247vw), -35px);
+    bottom: calc(0% + clamp(-240px, calc(-327.216px + 23.196vw), -195px));
+    transform: translate(-50%, -50%);
+    background-image: url("../assets/images/Vector-18.png");
+    z-index: 10;
+    width: clamp(83px, calc(-15.845px + 26.289vw), 134px);
+    height: 192px;
+}
+
+.hero-stone-div::after {
+    content: "";
+    position: absolute;
+    right: clamp(-187px, calc(15.732px + -35.567vw), -118px);
+    bottom: clamp(-240px, calc(-327.216px + 23.196vw), -195px);
+    transform: translate(-50%, -50%);
+    background-image: url("../assets/images/Vector-19.png");
+    background-position: right;
+    z-index: 10;
+    width: clamp(83px, calc(-19.722px + 27.32vw), 136px);
+    height: 192px;
+}
+
+
+.premium-quality-div{
+    max-width: 185px;
+    padding: 16px;
+    background-color: var(--color-accent-2);
+    box-shadow: 14px 13px 31.1px 0px #CCC3F380;
+    border-radius: 16px;
+}
+
+.hero-stone-avatar{
+    width: 79px;
+    height: 79px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.top-products-div{
+    max-width: 185px;
+    padding: 16px;
+    border-radius: 16px;
+    background-color: var(--color-accent-3);
+    box-shadow: 14px 13px 31.1px 0 #8AE88F8A;
+}
+
+.premium-quality-p,
+.top-products-p {
+    font-size: clamp(10px, calc(7.878px + 0.564vw), 16px);
+    line-height: clamp(14px, calc(10.463px + 0.941vw), 24px);
 }
 
 
